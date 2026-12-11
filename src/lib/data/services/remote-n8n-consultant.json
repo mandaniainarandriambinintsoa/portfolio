@@ -81,7 +81,7 @@
         },
         {
           "title": "Format d'intervention et tarif",
-          "content": "Mon tarif standard est de **400 $/jour ou 350 EUR/jour**, selon la devise du contrat. Une première mission peut commencer par un audit court avec recommandations, estimation et priorités. Les migrations et nouveaux workflows sont ensuite chiffrés par lot ou suivis au temps passé selon le niveau d'incertitude.\n\nPour un projet de six mois ou plus, nous pouvons réserver une capacité hebdomadaire après validation du périmètre, des responsabilités et des horaires de collaboration. La disponibilité exacte est confirmée pendant l'appel de cadrage."
+          "content": "Mon offre de lancement est à **200 EUR/jour au lieu de 350 EUR/jour**, pour les nouvelles missions et selon disponibilité. Une première mission peut commencer par un audit court avec recommandations, estimation et priorités. Les migrations et nouveaux workflows sont ensuite chiffrés par lot ou suivis au temps passé selon le niveau d'incertitude.\n\nPour un projet de six mois ou plus, nous pouvons réserver une capacité hebdomadaire après validation du périmètre, des responsabilités et des horaires de collaboration. La disponibilité exacte est confirmée pendant l'appel de cadrage."
         }
       ],
       "comparisonTable": {
@@ -129,7 +129,7 @@
         },
         {
           "question": "Combien coûte un consultant n8n à distance ?",
-          "answer": "Mon tarif standard est de 400 $/jour ou 350 EUR/jour selon la devise du contrat. Après un audit initial, je peux proposer une estimation par lot ou une capacité hebdomadaire pour une mission longue."
+          "answer": "Mon offre de lancement est à 200 EUR/jour au lieu de 350 EUR/jour, pour les nouvelles missions et selon disponibilité. Après un audit initial, je peux proposer une estimation par lot ou une capacité hebdomadaire pour une mission longue."
         },
         {
           "question": "Pouvez-vous migrer n8n Cloud vers une instance self-hosted ?",
@@ -269,7 +269,7 @@
         },
         {
           "title": "Engagement and rate structure",
-          "content": "My standard rate is **$400/day or EUR 350/day**, depending on the contract currency. A first engagement can begin with a short audit that produces recommendations, priorities and an implementation estimate. Migrations and new workflows can then be delivered in scoped batches or on a time-spent basis when uncertainty remains high.\n\nFor a six-month or longer project, we can reserve weekly capacity after confirming scope, ownership and collaboration hours. Exact availability is confirmed during the discovery call."
+          "content": "My introductory offer is **EUR 200/day instead of EUR 350/day**, for new engagements and subject to availability. A first engagement can begin with a short audit that produces recommendations, priorities and an implementation estimate. Migrations and new workflows can then be delivered in scoped batches or on a time-spent basis when uncertainty remains high.\n\nFor a six-month or longer project, we can reserve weekly capacity after confirming scope, ownership and collaboration hours. Exact availability is confirmed during the discovery call."
         }
       ],
       "comparisonTable": {
@@ -313,7 +313,7 @@
       "faq": [
         {
           "question": "How much does a remote n8n consultant cost?",
-          "answer": "My standard rate is $400/day or EUR 350/day depending on the contract currency. After an initial audit, I can estimate scoped batches or reserve weekly capacity for a longer engagement."
+          "answer": "My introductory offer is EUR 200/day instead of EUR 350/day, for new engagements and subject to availability. After an initial audit, I can estimate scoped batches or reserve weekly capacity for a longer engagement."
         },
         {
           "question": "Can you migrate n8n Cloud to a self-hosted instance?",

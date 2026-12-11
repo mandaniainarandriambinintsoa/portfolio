@@ -25,6 +25,8 @@ type PricingDict = {
   lines: PricingLine[];
   tjm_label: string;
   tjm_value: string;
+  tjm_original_value: string;
+  tjm_offer_label: string;
   tjm_note: string;
   cta: string;
   cta_href: string;
@@ -109,10 +111,18 @@ export default function Pricing({ dict }: { dict: PricingDict }) {
           <span className="text-xs font-semibold uppercase tracking-[0.16em] text-indigo-300">
             {dict.tjm_label}
           </span>
-          <div className="mt-1 flex flex-col gap-1 sm:flex-row sm:items-baseline sm:gap-4">
-            <span className="text-2xl font-bold text-white">{dict.tjm_value}</span>
-            <span className="text-sm text-slate-400">{dict.tjm_note}</span>
+          <div className="mt-2 flex flex-col items-center gap-2 sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-start sm:gap-x-3">
+            <div className="flex items-baseline gap-3">
+              <span className="text-3xl font-bold text-white">{dict.tjm_value}</span>
+              <span className="text-base text-slate-500 line-through decoration-slate-400/70 decoration-2">
+                {dict.tjm_original_value}
+              </span>
+            </div>
+            <span className="rounded-full border border-emerald-400/25 bg-emerald-400/[0.08] px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-emerald-300">
+              {dict.tjm_offer_label}
+            </span>
           </div>
+          <p className="mt-2 max-w-xl text-sm text-slate-400">{dict.tjm_note}</p>
         </div>
         <Link
           href={dict.cta_href}

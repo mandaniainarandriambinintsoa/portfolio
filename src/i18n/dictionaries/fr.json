@@ -615,7 +615,7 @@
             },
             {
               "title": "Collaboration et budget",
-              "content": "Basé à Antananarivo, je travaille en français et en anglais. Nous convenons des créneaux, jalons et critères d’acceptation. Mon tarif publié est de 350 €/jour. Le devis dépend du périmètre, de l’existant et des dépendances ; les frais tiers et la maintenance sont explicités."
+              "content": "Basé à Antananarivo, je travaille en français et en anglais. Nous convenons des créneaux, jalons et critères d’acceptation. Mon offre de lancement est à 200 €/jour au lieu du tarif habituel de 350 €/jour, pour les nouvelles missions et selon disponibilité. Le devis dépend du périmètre, de l’existant et des dépendances ; les frais tiers et la maintenance sont explicités."
             },
             {
               "title": "Reprendre ou construire",
@@ -657,7 +657,7 @@
           "faq": [
             {
               "question": "Combien coûte un développeur React à Madagascar ?",
-              "answer": "Le tarif publié est de 350 €/jour. Le délai et le budget sont estimés après examen du périmètre, de l’existant, des accès et des validations nécessaires."
+              "answer": "L’offre de lancement est à 200 €/jour au lieu du tarif habituel de 350 €/jour, pour les nouvelles missions et selon disponibilité. Le délai et le budget sont estimés après examen du périmètre, de l’existant, des accès et des validations nécessaires."
             },
             {
               "question": "Quelle est la différence entre React et Next.js ?",
@@ -669,7 +669,7 @@
             },
             {
               "question": "Quels sont vos délais de livraison ?",
-              "answer": "Le tarif publié est de 350 €/jour. Le délai et le budget sont estimés après examen du périmètre, de l’existant, des accès et des validations nécessaires."
+              "answer": "L’offre de lancement est à 200 €/jour au lieu du tarif habituel de 350 €/jour, pour les nouvelles missions et selon disponibilité. Le délai et le budget sont estimés après examen du périmètre, de l’existant, des accès et des validations nécessaires."
             },
             {
               "question": "Pourquoi choisir un freelance plutôt qu'une agence ?",
@@ -788,7 +788,7 @@
           "faq": [
             {
               "question": "Combien coûte un SaaS Next.js + Supabase ?",
-              "answer": "Un MVP SaaS Next.js + Supabase démarre à 3 500€, avec authentification, dashboard, base de données et première fonctionnalité métier. Les fonctions supplémentaires, Stripe, l'administration, les rôles ou l'IA sont chiffrés dans un devis cadré. Les missions évolutives peuvent être facturées au TJM de 350€/jour."
+              "answer": "Un MVP SaaS Next.js + Supabase démarre à 3 500€, avec authentification, dashboard, base de données et première fonctionnalité métier. Les fonctions supplémentaires, Stripe, l'administration, les rôles ou l'IA sont chiffrés dans un devis cadré. Pour les nouvelles missions évolutives, mon offre de lancement est à 200 €/jour au lieu de 350 €/jour, selon disponibilité."
             },
             {
               "question": "Pouvez-vous reprendre une application existante ?",
@@ -904,7 +904,7 @@
             },
             {
               "title": "Pourquoi un développeur Python & IA à Madagascar ?",
-              "content": "**Expertise IA appliquée** — Je ne suis pas un data scientist théorique. Je construis des produits IA fonctionnels que les utilisateurs finaux utilisent vraiment. Chaque projet est livré avec une interface utilisateur, pas juste un notebook Jupyter.\n\n**Tarifs compétitifs** — Un Agent IA (Claude/GPT + n8n + intégrations) démarre à 1 500€ chez moi. Pour les projets plus complexes (multi-rôles, IA intégrée à votre SaaS, scaling) c'est sur devis ou en TJM 350€/jour. À comparer aux 5 000€ à 20 000€ d'un freelance parisien équivalent. L'IA ne devrait pas être réservée aux entreprises avec de gros budgets.\n\n**Développement IA-assisté** — J'utilise Claude Code quotidiennement pour écrire du code plus vite et plus propre. Un agent IA qui développe avec l'aide d'autres IA — c'est méta, mais c'est efficace.\n\n**Stack complet** — Python pour l'IA + Next.js pour le frontend + Supabase pour le backend + N8N pour l'automatisation. Un seul interlocuteur pour tout votre projet, pas 3 freelances différents.\n\n**Fuseau GMT+3** — Collaboration en temps réel avec l'Europe. Communication en français et en anglais."
+              "content": "**Expertise IA appliquée** — Je ne suis pas un data scientist théorique. Je construis des produits IA fonctionnels que les utilisateurs finaux utilisent vraiment. Chaque projet est livré avec une interface utilisateur, pas juste un notebook Jupyter.\n\n**Tarifs compétitifs** — Un Agent IA (Claude/GPT + n8n + intégrations) démarre à 1 500€ chez moi. Pour les projets plus complexes (multi-rôles, IA intégrée à votre SaaS, scaling), le prix est établi sur devis ou avec mon offre de lancement à 200 €/jour au lieu de 350 €/jour, selon disponibilité. À comparer aux 5 000€ à 20 000€ d'un freelance parisien équivalent. L'IA ne devrait pas être réservée aux entreprises avec de gros budgets.\n\n**Développement IA-assisté** — J'utilise Claude Code quotidiennement pour écrire du code plus vite et plus propre. Un agent IA qui développe avec l'aide d'autres IA — c'est méta, mais c'est efficace.\n\n**Stack complet** — Python pour l'IA + Next.js pour le frontend + Supabase pour le backend + N8N pour l'automatisation. Un seul interlocuteur pour tout votre projet, pas 3 freelances différents.\n\n**Fuseau GMT+3** — Collaboration en temps réel avec l'Europe. Communication en français et en anglais."
             },
             {
               "title": "Cas d'usage IA pour les entreprises",
@@ -998,7 +998,7 @@
           "faq": [
             {
               "question": "Combien coûte un projet IA avec Python ?",
-              "answer": "Une automatisation n8n avec qualification IA démarre à 1 200€. Pour un agent plus complexe, une IA intégrée à un SaaS ou une architecture multi-rôles, le prix est établi sur devis ou au TJM de 350€/jour, avec un minimum de 5 jours."
+              "answer": "Une automatisation n8n avec qualification IA démarre à 1 200€. Pour un agent plus complexe, une IA intégrée à un SaaS ou une architecture multi-rôles, le prix est établi sur devis ou avec mon offre de lancement à 200 €/jour au lieu de 350 €/jour, avec un minimum de 5 jours et selon disponibilité."
             },
             {
               "question": "Faut-il de grosses données pour utiliser l'IA ?",
@@ -1247,7 +1247,7 @@
             },
             {
               "title": "Pourquoi travailler avec un développeur web freelance full stack",
-              "content": "Un développeur web freelance full stack prend en charge le parcours complet : cadrage, interface, API, données, déploiement et suivi. Vous évitez les passages répétés entre un commercial, un chef de projet, une équipe front et une équipe back pour chaque décision.\n\nMa stack principale reste JavaScript et TypeScript : React et Next.js pour l'interface, Node.js pour les API, PostgreSQL ou Supabase pour les données. Ce socle commun garde les types et les règles métier cohérents d'un bout à l'autre. Pour les clients en France, le travail à distance reste simple : je suis francophone, basé à Antananarivo en UTC+3, avec plusieurs heures de recouvrement chaque jour.\n\nMon TJM indicatif est de 350 €/jour. Le devis précise le périmètre, les livrables et les critères de validation avant le démarrage. Vous pouvez vérifier le niveau attendu dans le portfolio, puis choisir la spécialisation adaptée : React/Next.js, Node.js/API, Supabase ou agents IA."
+              "content": "Un développeur web freelance full stack prend en charge le parcours complet : cadrage, interface, API, données, déploiement et suivi. Vous évitez les passages répétés entre un commercial, un chef de projet, une équipe front et une équipe back pour chaque décision.\n\nMa stack principale reste JavaScript et TypeScript : React et Next.js pour l'interface, Node.js pour les API, PostgreSQL ou Supabase pour les données. Ce socle commun garde les types et les règles métier cohérents d'un bout à l'autre. Pour les clients en France, le travail à distance reste simple : je suis francophone, basé à Antananarivo en UTC+3, avec plusieurs heures de recouvrement chaque jour.\n\nMon offre de lancement est à 200 €/jour au lieu de mon TJM habituel de 350 €/jour, pour les nouvelles missions et selon disponibilité. Le devis précise le périmètre, les livrables et les critères de validation avant le démarrage. Vous pouvez vérifier le niveau attendu dans le portfolio, puis choisir la spécialisation adaptée : React/Next.js, Node.js/API, Supabase ou agents IA."
             },
             {
               "title": "Des réalisations vérifiables avant de choisir votre développeur",
@@ -1297,7 +1297,7 @@
             },
             {
               "icon": "savings",
-              "title": "TJM 350 €/jour",
+              "title": "Offre : 200 €/jour au lieu de 350 €",
               "description": "Premium accessible, sous les 400-700 €/jour des freelances EU."
             },
             {
@@ -1359,7 +1359,7 @@
             },
             {
               "question": "Pourquoi recruter un développeur full stack à Madagascar ?",
-              "answer": "Mon TJM est de 350 €/jour, francophone et aligné sur les fuseaux européens (UTC+3). Un premium accessible face aux 400 à 700 €/jour des freelances européens : vous gardez une qualité senior tout en maîtrisant votre budget produit."
+              "answer": "Mon offre de lancement est à 200 €/jour au lieu de mon TJM habituel de 350 €/jour, pour les nouvelles missions et selon disponibilité. Je suis francophone et aligné sur les fuseaux européens (UTC+3), pour une collaboration directe et un budget produit maîtrisé."
             },
             {
               "question": "JavaScript convient-il vraiment au back-end ?",
@@ -1375,7 +1375,7 @@
             },
             {
               "question": "Combien coûte un développeur JavaScript à Madagascar ?",
-              "answer": "Mon TJM est de 350 €/jour, ajusté selon la complexité du projet. Cela reste nettement compétitif face aux 400 à 700 €/jour des marchés européens, pour une qualité équivalente."
+              "answer": "Mon offre de lancement est à 200 €/jour au lieu de mon TJM habituel de 350 €/jour, pour les nouvelles missions et selon disponibilité. Le devis reste ajusté à la complexité et au périmètre du projet."
             }
           ]
         },
@@ -1414,7 +1414,7 @@
             },
             {
               "title": "Tarifs : premium accessible depuis Madagascar",
-              "content": "Mon TJM est de 350 €/jour pour un backend Node.js de production, livré directement sans marge d'intermédiaire.\n\nJe me positionne en premium accessible : un tarif nettement inférieur aux 400 à 700 €/jour des agences et freelances européens, mais aligné sur un niveau d'expertise senior et un travail livré directement, sans marge d'intermédiaire. Vous payez du code de production et un interlocuteur unique, pas une structure commerciale. Le périmètre, le délai et le prix sont fixés avant de commencer, et je fournis un devis sous 48h après notre premier échange. Pas de facturation surprise en cours de route."
+              "content": "Mon offre de lancement est à 200 €/jour au lieu de mon TJM habituel de 350 €/jour pour un backend Node.js de production, livré directement sans marge d'intermédiaire. Elle s'applique aux nouvelles missions, selon disponibilité.\n\nVous payez du code de production et un interlocuteur unique, pas une structure commerciale. Le périmètre, le délai et le prix sont fixés avant de commencer, et je fournis un devis sous 48h après notre premier échange. Pas de facturation surprise en cours de route."
             },
             {
               "title": "Comment se déroule un projet backend",
@@ -1498,7 +1498,7 @@
           "faq": [
             {
               "question": "Combien coûte un développeur Node.js à Madagascar ?",
-              "answer": "Mon TJM est de 350 €/jour. Je me positionne en premium accessible : nettement sous les 400 à 700 €/jour des agences européennes, pour une expertise senior et un devis fixé sous 48h."
+              "answer": "Mon offre de lancement est à 200 €/jour au lieu de mon TJM habituel de 350 €/jour, pour les nouvelles missions et selon disponibilité. Le périmètre est cadré et le devis fixé sous 48h."
             },
             {
               "question": "Travailles-tu avec Express, NestJS ou les deux ?",
@@ -1700,7 +1700,7 @@
             },
             {
               "title": "Comparer le coût complet",
-              "content": "Comparez le même périmètre : cadrage, réalisation, tests, licences, hébergement, documentation et maintenance. Mon tarif publié est de 350 €/jour ; cela ne démontre pas qu’un modèle est toujours moins cher que l’autre."
+              "content": "Comparez le même périmètre : cadrage, réalisation, tests, licences, hébergement, documentation et maintenance. Mon offre de lancement est à 200 €/jour au lieu du tarif habituel de 350 €/jour, pour les nouvelles missions et selon disponibilité ; cela ne démontre pas qu’un modèle est toujours moins cher que l’autre."
             },
             {
               "title": "Vérifier avant de signer",
@@ -1724,7 +1724,7 @@
             },
             {
               "icon": "savings",
-              "title": "350 €/jour direct",
+              "title": "200 €/jour au lieu de 350 €",
               "description": "Sans marge de structure ni couche commerciale."
             },
             {
@@ -1793,7 +1793,7 @@
             },
             {
               "title": "Délai, tarif et propriété",
-              "content": "Un premier agent vocal fonctionnel se livre généralement en 2 à 3 semaines selon le périmètre et les intégrations. Mon TJM est de 350 €/jour, facturé en direct sans marge d'intermédiaire, avec un périmètre et un prix fixés avant de démarrer et un devis sous 48h.\n\nJe travaille en remote avec des clients en Europe et à l'international. À la livraison, l'agent, ses prompts et l'orchestration vous appartiennent, documentés et déployables, sans verrouillage propriétaire."
+              "content": "Un premier agent vocal fonctionnel se livre généralement en 2 à 3 semaines selon le périmètre et les intégrations. Mon offre de lancement est à 200 €/jour au lieu de mon TJM habituel de 350 €/jour, facturée en direct pour les nouvelles missions et selon disponibilité. Le périmètre et le prix sont fixés avant de démarrer, avec un devis sous 48h.\n\nJe travaille en remote avec des clients en Europe et à l'international. À la livraison, l'agent, ses prompts et l'orchestration vous appartiennent, documentés et déployables, sans verrouillage propriétaire."
             },
             {
               "title": "Comment je construis un agent vocal IA en production",
@@ -1897,7 +1897,7 @@
             },
             {
               "question": "Combien coûte la création d'un agent vocal IA ?",
-              "answer": "Le budget dépend du scénario, du nombre d'intégrations, du canal web ou téléphonique et du volume d'appels. Je chiffre d'abord la conception et l'intégration au forfait ou à mon TJM de 350 €/jour, puis je distingue les coûts récurrents de téléphonie, de voix et de modèle IA. Vous recevez une estimation du coût par appel avant la mise en production."
+              "answer": "Le budget dépend du scénario, du nombre d'intégrations, du canal web ou téléphonique et du volume d'appels. Je chiffre d'abord la conception et l'intégration au forfait ou avec mon offre de lancement à 200 €/jour au lieu de 350 €/jour, pour les nouvelles missions et selon disponibilité. Je distingue ensuite les coûts récurrents de téléphonie, de voix et de modèle IA. Vous recevez une estimation du coût par appel avant la mise en production."
             },
             {
               "question": "Les données des appels sont-elles conformes RGPD ?",
@@ -1985,7 +1985,7 @@
             },
             {
               "title": "Livrables, délai et tarif",
-              "content": "Vous recevez un diagnostic priorisé, la cartographie des coûts techniques, les corrections convenues dans le code, les mesures avant/après et une liste de garde-fous pour éviter le retour du problème. Un audit ciblé peut être réalisé en quelques jours ; une optimisation complète dépend du nombre de routes, de fournisseurs et de flux de données.\n\nJe travaille au **TJM de 350 €**, avec un périmètre et un devis établis avant de commencer. L'intervention peut être autonome ou intégrée à une mission d'amélioration continue."
+              "content": "Vous recevez un diagnostic priorisé, la cartographie des coûts techniques, les corrections convenues dans le code, les mesures avant/après et une liste de garde-fous pour éviter le retour du problème. Un audit ciblé peut être réalisé en quelques jours ; une optimisation complète dépend du nombre de routes, de fournisseurs et de flux de données.\n\nMon **offre de lancement est à 200 €/jour au lieu de 350 €/jour**, pour les nouvelles missions et selon disponibilité, avec un périmètre et un devis établis avant de commencer. L'intervention peut être autonome ou intégrée à une mission d'amélioration continue."
             }
           ],
           "comparisonTable": {
@@ -2079,7 +2079,7 @@
             },
             {
               "title": "Méthode et livrables",
-              "content": "État initial daté, problèmes avec URL et preuve, priorités, corrections puis nouvelle vérification. Les mesures comparent des périodes équivalentes et séparent marque, offres, pays et conversions. Le tarif publié est de 350 €/jour ; le périmètre est défini sur devis."
+              "content": "État initial daté, problèmes avec URL et preuve, priorités, corrections puis nouvelle vérification. Les mesures comparent des périodes équivalentes et séparent marque, offres, pays et conversions. L'offre de lancement est à 200 €/jour au lieu du tarif habituel de 350 €/jour, pour les nouvelles missions et selon disponibilité ; le périmètre est défini sur devis."
             }
           ],
           "features": [
@@ -2168,7 +2168,7 @@
             },
             {
               "title": "Quand un FDE freelance plutôt qu'un dev classique ou une agence",
-              "content": "Le FDE est le bon choix quand votre vrai blocage n'est pas « écrire cette spec » mais « comprendre le problème et construire la bonne solution ». Vous gagnez un interlocuteur qui possède le résultat, du cadrage à la mise en production, sans intermédiaire ni passage de relais.\n\nUn développeur classique exécute une spec, souvent en silo. Une agence apporte une équipe mais ajoute des couches (commercial, chef de projet). Pour un problème cadré où il faut aller du besoin à la solution rapidement, le FDE freelance est le plus direct. Mon TJM est de 350 €/jour, devis sous 48h, en remote avec des clients en Europe et à l'international. Pour les très gros programmes multi-profils, une agence reste plus adaptée."
+              "content": "Le FDE est le bon choix quand votre vrai blocage n'est pas « écrire cette spec » mais « comprendre le problème et construire la bonne solution ». Vous gagnez un interlocuteur qui possède le résultat, du cadrage à la mise en production, sans intermédiaire ni passage de relais.\n\nUn développeur classique exécute une spec, souvent en silo. Une agence apporte une équipe mais ajoute des couches (commercial, chef de projet). Pour un problème cadré où il faut aller du besoin à la solution rapidement, le FDE freelance est le plus direct. Mon offre de lancement est à 200 €/jour au lieu de mon TJM habituel de 350 €/jour, pour les nouvelles missions et selon disponibilité, avec un devis sous 48h. Je travaille en remote avec des clients en Europe et à l'international. Pour les très gros programmes multi-profils, une agence reste plus adaptée."
             }
           ],
           "features": [
@@ -2264,7 +2264,7 @@
             },
             {
               "question": "Combien de temps et combien ça coûte ?",
-              "answer": "Selon le périmètre, une première solution en production se livre souvent en quelques semaines. Mon TJM est de 350 €/jour, facturé en direct sans marge d'intermédiaire, avec un devis sous 48h. Je travaille en remote avec des clients en Europe et à l'international."
+              "answer": "Selon le périmètre, une première solution en production se livre souvent en quelques semaines. Mon offre de lancement est à 200 €/jour au lieu de mon TJM habituel de 350 €/jour, facturée en direct pour les nouvelles missions et selon disponibilité, avec un devis sous 48h. Je travaille en remote avec des clients en Europe et à l'international."
             }
           ]
         },
@@ -2298,7 +2298,7 @@
   },
   "pricing": {
     "title": "TARIFS",
-    "subtitle": "Trois expertises, un tarif journalier clair. Chaque projet est ensuite cadré avec un devis adapté à son périmètre.",
+    "subtitle": "Trois expertises, un tarif de lancement clair. Chaque projet est ensuite cadré avec un devis adapté à son périmètre.",
     "lines": [
       {
         "icon": "code",
@@ -2334,9 +2334,11 @@
         }
       }
     ],
-    "tjm_label": "Tarif journalier",
-    "tjm_value": "TJM 350 € / jour",
-    "tjm_note": "Le périmètre et le budget final sont définis sur devis.",
+    "tjm_label": "Offre de lancement",
+    "tjm_value": "200 € / jour",
+    "tjm_original_value": "350 € / jour",
+    "tjm_offer_label": "Tarif réduit",
+    "tjm_note": "Pour les nouvelles missions, selon disponibilité. Le périmètre et le budget final sont définis sur devis.",
     "cta": "Demander un devis",
     "cta_href": "/fr/contact"
   },

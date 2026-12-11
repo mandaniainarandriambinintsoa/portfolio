@@ -74,7 +74,7 @@
         },
         {
           "title": "Capacité, tarif et continuité",
-          "content": "Mon tarif standard publié est de **350 € par jour**. L'intervention peut couvrir un audit court, un lot au périmètre défini ou une capacité hebdomadaire réservée. Le devis précise ce qui est inclus, les services tiers, le calendrier, la propriété des livrables et les conditions de maintenance.\n\nComme tout freelance, ma capacité est limitée. Pour réduire le risque de dépendance, les dépôts, comptes, secrets et environnements restent sous votre contrôle. La documentation, les exports versionnés et les points de transfert permettent à votre équipe ou à un autre intervenant de poursuivre le travail."
+          "content": "Mon offre de lancement est à **200 € par jour au lieu de 350 €**, pour les nouvelles missions et selon disponibilité. L'intervention peut couvrir un audit court, un lot au périmètre défini ou une capacité hebdomadaire réservée. Le devis précise ce qui est inclus, les services tiers, le calendrier, la propriété des livrables et les conditions de maintenance.\n\nComme tout freelance, ma capacité est limitée. Pour réduire le risque de dépendance, les dépôts, comptes, secrets et environnements restent sous votre contrôle. La documentation, les exports versionnés et les points de transfert permettent à votre équipe ou à un autre intervenant de poursuivre le travail."
         }
       ],
       "comparisonTable": {
@@ -128,7 +128,7 @@
         },
         {
           "question": "Quel est votre tarif pour un renfort technique ?",
-          "answer": "Mon tarif standard est de 350 € par jour. Le budget dépend du périmètre, des dépendances et du niveau de reprise nécessaire."
+          "answer": "Mon offre de lancement est à 200 € par jour au lieu de 350 €, pour les nouvelles missions et selon disponibilité. Le budget dépend du périmètre, des dépendances et du niveau de reprise nécessaire."
         },
         {
           "question": "Comment évitez-vous la dépendance à un freelance ?",
@@ -217,7 +217,7 @@
         },
         {
           "title": "Capacity, rate and continuity",
-          "content": "My published standard rate is **EUR 350 per day or USD 400 per day**, depending on contract currency. The engagement may cover a short audit, a defined workstream or reserved weekly capacity. The proposal specifies included work, third-party services, timing, deliverable ownership and maintenance terms.\n\nLike any freelancer, my capacity is limited. Repositories, accounts, secrets and environments remain under your control to reduce dependency. Documentation, versioned exports and handoff sessions let your team or another contributor continue the work."
+          "content": "My introductory offer is **EUR 200 per day instead of EUR 350**, for new engagements and subject to availability. The engagement may cover a short audit, a defined workstream or reserved weekly capacity. The proposal specifies included work, third-party services, timing, deliverable ownership and maintenance terms.\n\nLike any freelancer, my capacity is limited. Repositories, accounts, secrets and environments remain under your control to reduce dependency. Documentation, versioned exports and handoff sessions let your team or another contributor continue the work."
         }
       ],
       "comparisonTable": {
@@ -271,7 +271,7 @@
         },
         {
           "question": "What is your rate for technical delivery support?",
-          "answer": "My standard rate is EUR 350 per day or USD 400 per day depending on contract currency. Budget depends on scope, dependencies and the amount of recovery work required."
+          "answer": "My introductory offer is EUR 200 per day instead of EUR 350, for new engagements and subject to availability. Budget depends on scope, dependencies and the amount of recovery work required."
         },
         {
           "question": "How do you prevent freelancer dependency?",

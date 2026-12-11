@@ -174,7 +174,7 @@
             },
             {
               "title": "AI automation consulting cost and engagement",
-              "content": "My standard international rate is **$400 per day**. A first engagement starts with a focused process review and a written scope. Depending on complexity, the first production workflow can then be delivered as a small fixed batch or on a day-rate basis when integrations still need discovery.\n\nI work remotely from GMT+3 with planned overlap for US meetings and asynchronous delivery through written decisions, short updates and demonstrations. Larger programs requiring several simultaneous specialists remain a better fit for an agency."
+              "content": "My introductory rate is **€200 per day instead of €350**, for new engagements and subject to availability. A first engagement starts with a focused process review and a written scope. Depending on complexity, the first production workflow can then be delivered as a small fixed batch or on a day-rate basis when integrations still need discovery.\n\nI work remotely from GMT+3 with planned overlap for US meetings and asynchronous delivery through written decisions, short updates and demonstrations. Larger programs requiring several simultaneous specialists remain a better fit for an agency."
             }
           ],
           "comparisonTable": {
@@ -226,7 +226,7 @@
             },
             {
               "question": "How much does AI automation consulting cost?",
-              "answer": "My standard international rate is $400 per day. I begin with a focused process review and provide a written scope before implementation. The total depends on integrations, exceptions and operational risk."
+              "answer": "My introductory offer is €200 per day instead of the standard €350, for new engagements and subject to availability. I begin with a focused process review and provide a written scope before implementation. The total depends on integrations, exceptions and operational risk."
             },
             {
               "question": "Which tools do you use?",
@@ -650,7 +650,7 @@
             },
             {
               "title": "Collaboration and budget",
-              "content": "Based in Antananarivo, I work in French and English. We agree on overlap hours, milestones and acceptance criteria. My published rate is €350/day. Quotes depend on scope, existing systems and dependencies, with third-party costs and maintenance made explicit."
+              "content": "Based in Antananarivo, I work in French and English. We agree on overlap hours, milestones and acceptance criteria. My introductory offer is €200/day instead of my standard €350/day, for new engagements and subject to availability. Quotes depend on scope, existing systems and dependencies, with third-party costs and maintenance made explicit."
             },
             {
               "title": "Improve or build",
@@ -692,7 +692,7 @@
           "faq": [
             {
               "question": "How much does a React / Next.js project cost from Madagascar?",
-              "answer": "The published rate is €350/day. Timeline and budget are estimated after reviewing scope, existing systems, access and required approvals."
+              "answer": "The introductory offer is €200/day instead of the standard €350/day, for new engagements and subject to availability. Timeline and budget are estimated after reviewing scope, existing systems, access and required approvals."
             },
             {
               "question": "What's the difference between React and Next.js?",
@@ -704,7 +704,7 @@
             },
             {
               "question": "What are your delivery timelines?",
-              "answer": "The published rate is €350/day. Timeline and budget are estimated after reviewing scope, existing systems, access and required approvals."
+              "answer": "The introductory offer is €200/day instead of the standard €350/day, for new engagements and subject to availability. Timeline and budget are estimated after reviewing scope, existing systems, access and required approvals."
             },
             {
               "question": "Why hire a freelancer instead of an agency?",
@@ -712,7 +712,7 @@
             },
             {
               "question": "Is the code maintainable after delivery?",
-              "answer": "The published rate is €350/day. Timeline and budget are estimated after reviewing scope, existing systems, access and required approvals."
+              "answer": "The introductory offer is €200/day instead of the standard €350/day, for new engagements and subject to availability. Timeline and budget are estimated after reviewing scope, existing systems, access and required approvals."
             },
             {
               "question": "Can you take over an existing React project?",
@@ -823,7 +823,7 @@
           "faq": [
             {
               "question": "How much does a Next.js + Supabase SaaS cost?",
-              "answer": "A Next.js + Supabase SaaS MVP starts at $4,000, including authentication, dashboard, database and the first core business feature. Additional features, Stripe, administration, roles or AI are included in a scoped estimate. Evolving engagements can use my $400/day international rate."
+              "answer": "A Next.js + Supabase SaaS MVP starts at $4,000, including authentication, dashboard, database and the first core business feature. Additional features, Stripe, administration, roles or AI are included in a scoped estimate. For new evolving engagements, my introductory offer is €200/day instead of €350/day, subject to availability."
             },
             {
               "question": "Can you work on an existing application?",
@@ -939,7 +939,7 @@
             },
             {
               "title": "Why a Python & AI developer from Madagascar?",
-              "content": "**Applied AI expertise** — I'm not a theoretical data scientist. I build functional AI products that end users actually use. Every project ships with a user interface, not just a Jupyter notebook.\n\n**Competitive rates** — An AI Agent (Claude/GPT + n8n + integrations) starts at €1,500 with me. More complex projects (multi-role, AI integrated into your SaaS, scaling) are on request or via day rate at €350/day. Compare with €5,000-20,000 from an equivalent US/European freelancer. AI shouldn't be reserved for companies with big budgets.\n\n**AI-assisted development** — I use Claude Code daily to write code faster and cleaner. An AI developer who builds with the help of other AIs — it's meta, but it works.\n\n**Complete stack** — Python for AI + Next.js for frontend + Supabase for backend + N8N for automation. One point of contact for your entire project, not 3 different freelancers.\n\n**GMT+3 timezone** — Real-time collaboration with Europe. Communication in French and English."
+              "content": "**Applied AI expertise** — I'm not a theoretical data scientist. I build functional AI products that end users actually use. Every project ships with a user interface, not just a Jupyter notebook.\n\n**Competitive rates** — An AI Agent (Claude/GPT + n8n + integrations) starts at €1,500 with me. More complex projects (multi-role, AI integrated into your SaaS, scaling) are quoted individually or use my introductory offer at €200/day instead of €350/day, subject to availability. Compare with €5,000-20,000 from an equivalent US/European freelancer. AI shouldn't be reserved for companies with big budgets.\n\n**AI-assisted development** — I use Claude Code daily to write code faster and cleaner. An AI developer who builds with the help of other AIs — it's meta, but it works.\n\n**Complete stack** — Python for AI + Next.js for frontend + Supabase for backend + N8N for automation. One point of contact for your entire project, not 3 different freelancers.\n\n**GMT+3 timezone** — Real-time collaboration with Europe. Communication in French and English."
             },
             {
               "title": "AI use cases for businesses",
@@ -1029,7 +1029,7 @@
           "faq": [
             {
               "question": "How much does a Python AI project cost?",
-              "answer": "An AI Agent (Claude/GPT + n8n + CRM/email integrations) starts at €1,500 — tier visible in the homepage Pricing grid. More complex projects (multi-role, AI integrated into your SaaS, cloud scaling) are on request or via day rate at €350/day, 5-day minimum."
+              "answer": "An AI Agent (Claude/GPT + n8n + CRM/email integrations) starts at €1,500 — tier visible in the homepage Pricing grid. More complex projects (multi-role, AI integrated into your SaaS, cloud scaling) are quoted individually or use my introductory offer at €200/day instead of €350/day, with a 5-day minimum and subject to availability."
             },
             {
               "question": "Do I need big data to use AI?",
@@ -1278,7 +1278,7 @@
             },
             {
               "title": "Why work with a freelance full stack web developer",
-              "content": "A freelance full stack web developer can own the complete delivery path: scoping, interface, API, data, deployment and follow-up. You avoid routing every decision through a sales contact, project manager, front-end team and back-end team.\n\nMy main stack is JavaScript and TypeScript: React and Next.js for the interface, Node.js for APIs, PostgreSQL or Supabase for data. That shared foundation keeps types and business rules consistent from end to end. Remote work with European clients is straightforward: I work in French and English from Antananarivo on UTC+3, with several hours of daily overlap.\n\nMy indicative day rate is €350. The quote defines scope, deliverables and acceptance criteria before work starts. You can check the expected level in the portfolio, then choose the relevant specialization: React/Next.js, Node.js/API, Supabase or AI agents."
+              "content": "A freelance full stack web developer can own the complete delivery path: scoping, interface, API, data, deployment and follow-up. You avoid routing every decision through a sales contact, project manager, front-end team and back-end team.\n\nMy main stack is JavaScript and TypeScript: React and Next.js for the interface, Node.js for APIs, PostgreSQL or Supabase for data. That shared foundation keeps types and business rules consistent from end to end. Remote work with European clients is straightforward: I work in French and English from Antananarivo on UTC+3, with several hours of daily overlap.\n\nMy introductory offer is €200/day instead of my standard €350/day, for new engagements and subject to availability. The quote defines scope, deliverables and acceptance criteria before work starts. You can check the expected level in the portfolio, then choose the relevant specialization: React/Next.js, Node.js/API, Supabase or AI agents."
             },
             {
               "title": "Review verifiable delivery before choosing a developer",
@@ -1328,7 +1328,7 @@
             },
             {
               "icon": "savings",
-              "title": "€350/day rate",
+              "title": "Offer: €200/day instead of €350",
               "description": "Accessible premium, below the €400-700/day of EU freelancers."
             },
             {
@@ -1390,7 +1390,7 @@
             },
             {
               "question": "Why hire a fullstack developer in Madagascar?",
-              "answer": "My day rate is €350, French speaking and aligned with European time zones (UTC+3). An accessible premium against the €400 to 700/day of European freelancers: you keep senior quality while controlling your product budget."
+              "answer": "My introductory offer is €200/day instead of my standard €350/day, for new engagements and subject to availability. I work in French and English and align with European time zones (UTC+3), for direct collaboration and a controlled product budget."
             },
             {
               "question": "Is JavaScript really suitable for the back-end?",
@@ -1406,7 +1406,7 @@
             },
             {
               "question": "How much does a JavaScript developer in Madagascar cost?",
-              "answer": "My day rate is €350, adjusted to project complexity. It stays clearly competitive against the €400 to 700/day of European markets, for equivalent quality."
+              "answer": "My introductory offer is €200/day instead of my standard €350/day, for new engagements and subject to availability. The quote is still adjusted to project complexity and scope."
             }
           ]
         },
@@ -1445,7 +1445,7 @@
             },
             {
               "title": "Pricing: accessible premium from Madagascar",
-              "content": "My day rate is €350 for a production-grade Node.js backend, delivered directly with no middleman margin.\n\nI position myself as accessible premium: a rate well below the €400 to 700/day of European agencies and freelancers, but matched to senior expertise and work delivered directly, with no middleman margin. You pay for production code and a single point of contact, not a sales structure. Scope, timeline and price are set before we start, and I send a quote within 48h of our first call. No surprise billing along the way."
+              "content": "My introductory offer is €200/day instead of my standard €350/day for a production-grade Node.js backend, delivered directly with no middleman margin. It applies to new engagements and is subject to availability.\n\nYou pay for production code and a single point of contact, not a sales structure. Scope, timeline and price are set before we start, and I send a quote within 48h of our first call. No surprise billing along the way."
             },
             {
               "title": "How a backend project runs",
@@ -1529,7 +1529,7 @@
           "faq": [
             {
               "question": "How much does a Node.js developer in Madagascar cost?",
-              "answer": "My day rate is €350. I position myself as accessible premium: clearly below the €400 to 700/day of European agencies, for senior expertise and a quote sent within 48h."
+              "answer": "My introductory offer is €200/day instead of my standard €350/day, for new engagements and subject to availability. Scope is agreed and a quote is sent within 48h."
             },
             {
               "question": "Do you work with Express, NestJS or both?",
@@ -1719,7 +1719,7 @@
             },
             {
               "title": "Compare total cost",
-              "content": "Compare equal scopes: discovery, implementation, tests, licenses, hosting, documentation and maintenance. My published rate is €350/day; this does not prove that one model is always cheaper."
+              "content": "Compare equal scopes: discovery, implementation, tests, licenses, hosting, documentation and maintenance. My introductory offer is €200/day instead of the standard €350/day, for new engagements and subject to availability; this does not prove that one model is always cheaper."
             },
             {
               "title": "Verify before committing",
@@ -1743,7 +1743,7 @@
             },
             {
               "icon": "savings",
-              "title": "€350/day direct",
+              "title": "€200/day instead of €350",
               "description": "No structure margin, no commercial layer."
             },
             {
@@ -1812,7 +1812,7 @@
             },
             {
               "title": "Timeline, pricing and ownership",
-              "content": "A first working voice agent typically ships in 2 to 3 weeks depending on scope and integrations. My day rate is €350, billed directly with no middleman markup, with scope and price fixed before we start and a quote within 48h.\n\nI work remotely with clients in Europe and internationally. On delivery, the agent, its prompts and the orchestration are yours, documented and deployable, with no proprietary lock-in."
+              "content": "A first working voice agent typically ships in 2 to 3 weeks depending on scope and integrations. My introductory offer is €200/day instead of my standard €350/day, billed directly for new engagements and subject to availability. Scope and price are fixed before we start, with a quote within 48h.\n\nI work remotely with clients in Europe and internationally. On delivery, the agent, its prompts and the orchestration are yours, documented and deployable, with no proprietary lock-in."
             },
             {
               "title": "How I build a production AI voice agent",
@@ -1916,7 +1916,7 @@
             },
             {
               "question": "How much does it cost to build an AI voice agent?",
-              "answer": "The budget depends on the conversation flow, number of integrations, web or phone channel and expected call volume. I price design and integration as a scoped project or at my €350 day rate, then separate recurring telephony, voice and AI model costs. You receive an estimated cost per call before production."
+              "answer": "The budget depends on the conversation flow, number of integrations, web or phone channel and expected call volume. I price design and integration as a scoped project or with my introductory offer at €200/day instead of €350/day, for new engagements and subject to availability. I then separate recurring telephony, voice and AI model costs. You receive an estimated cost per call before production."
             },
             {
               "question": "Is call data GDPR-compliant?",
@@ -2004,7 +2004,7 @@
             },
             {
               "title": "Deliverables, timeline and rate",
-              "content": "You receive a prioritized diagnosis, a map of technical cost drivers, the agreed code changes, before-and-after measurements and guardrails to prevent the issue returning. A focused audit can take a few days; a full optimization depends on the number of routes, providers and data flows.\n\nMy standard rate is **EUR 350/day**, with scope and quote agreed before work starts. The engagement can stand alone or become part of continuous product improvement."
+              "content": "You receive a prioritized diagnosis, a map of technical cost drivers, the agreed code changes, before-and-after measurements and guardrails to prevent the issue returning. A focused audit can take a few days; a full optimization depends on the number of routes, providers and data flows.\n\nMy **introductory offer is EUR 200/day instead of EUR 350/day**, for new engagements and subject to availability, with scope and quote agreed before work starts. The engagement can stand alone or become part of continuous product improvement."
             }
           ],
           "comparisonTable": {
@@ -2098,7 +2098,7 @@
             },
             {
               "title": "Method and deliverables",
-              "content": "A dated baseline, URL-level evidence, priorities, corrections and fresh verification. Compare equivalent periods and separate brand, services, countries and conversions. The published daily rate is €350; scope is quoted individually."
+              "content": "A dated baseline, URL-level evidence, priorities, corrections and fresh verification. Compare equivalent periods and separate brand, services, countries and conversions. The introductory offer is €200/day instead of the standard €350/day, for new engagements and subject to availability; scope is quoted individually."
             }
           ],
           "features": [
@@ -2187,7 +2187,7 @@
             },
             {
               "title": "Engagement model for US companies",
-              "content": "The best fit is a defined operational problem that needs discovery and implementation: an automation to productionize, an internal tool to ship, an AI integration to make reliable or a customer workflow to connect end to end. I can own the first release and document the system for your team, or continue as a fractional technical partner.\n\nMy standard international rate is $400 per day, with a written scope and estimate within 48 hours. A classic developer remains appropriate when the specification is already complete; a larger agency is better for programs requiring several full-time specialists at once."
+              "content": "The best fit is a defined operational problem that needs discovery and implementation: an automation to productionize, an internal tool to ship, an AI integration to make reliable or a customer workflow to connect end to end. I can own the first release and document the system for your team, or continue as a fractional technical partner.\n\nMy introductory offer is €200 per day instead of the standard €350, for new engagements and subject to availability, with a written scope and estimate within 48 hours. A classic developer remains appropriate when the specification is already complete; a larger agency is better for programs requiring several full-time specialists at once."
             }
           ],
           "features": [
@@ -2287,7 +2287,7 @@
             },
             {
               "question": "How much does a contract Forward Deployed Engineer cost?",
-              "answer": "My standard international rate is $400 per day. Depending on scope, a first production release often ships in a few weeks. You receive a written scope and estimate within 48 hours, with no agency markup."
+              "answer": "My introductory offer is €200 per day instead of the standard €350, for new engagements and subject to availability. Depending on scope, a first production release often ships in a few weeks. You receive a written scope and estimate within 48 hours, with no agency markup."
             }
           ]
         },
@@ -2321,7 +2321,7 @@
   },
   "pricing": {
     "title": "PRICING",
-    "subtitle": "Three areas of expertise, one clear day rate. Each project is then scoped with a tailored quote.",
+    "subtitle": "Three areas of expertise, one clear introductory rate. Each project is then scoped with a tailored quote.",
     "lines": [
       {
         "icon": "code",
@@ -2357,9 +2357,11 @@
         }
       }
     ],
-    "tjm_label": "Day rate",
-    "tjm_value": "Day rate $400 / day",
-    "tjm_note": "Final scope and budget are defined in a tailored quote.",
+    "tjm_label": "Introductory offer",
+    "tjm_value": "€200 / day",
+    "tjm_original_value": "€350 / day",
+    "tjm_offer_label": "Reduced rate",
+    "tjm_note": "For new engagements, subject to availability. Final scope and budget are defined in a tailored quote.",
     "cta": "Request a quote",
     "cta_href": "/en/contact"
   },
